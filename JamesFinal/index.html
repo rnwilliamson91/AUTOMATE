@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sheep Breed Fiber Atlas</title>
+  <meta name="description" content="A personal webpage about sheep breeds, micron count, uses, and weights." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <nav class="top-nav" aria-label="Main navigation">
+      <p class="logo">Fiber Atlas</p>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#breeds">Breeds</a></li>
+        <li><a href="#compare">Compare</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">
+        Switch to Dark Mode
+      </button>
+    </nav>
+
+    <section class="hero" id="about">
+      <p class="eyebrow">Personal Web Project</p>
+      <h1>Sheep Breeds, Fiber Micron Counts, and Farm Value</h1>
+      <p>
+        I love tracking sheep breeds by fleece quality and utility. This page compares micron count, wool uses,
+        fleece weight, and body weight so spinners and farmers can make smarter choices.
+      </p>
+    </section>
+  </header>
+
+  <main>
+    <section class="controls" id="breeds" aria-label="Breed filters">
+      <h2>Breed Explorer</h2>
+      <div class="control-row">
+        <label>
+          Search breed
+          <input id="search" type="text" placeholder="Try Merino or Romney" />
+        </label>
+
+        <label>
+          Best use
+          <select id="use-filter">
+            <option value="all">All uses</option>
+            <option value="next-to-skin">Next-to-skin garments</option>
+            <option value="outerwear">Outerwear and blankets</option>
+            <option value="handspinning">Handspinning and artisan yarn</option>
+          </select>
+        </label>
+
+        <button id="show-finest" class="action" type="button">Highlight Finest Wool</button>
+      </div>
+      <p id="result-count" class="result-count">Showing 0 breeds</p>
+    </section>
+
+    <section class="breed-grid" id="breed-grid" aria-live="polite"></section>
+
+    <section id="compare" class="compare">
+      <article>
+        <h2>Quick Comparison Notes</h2>
+        <ul>
+          <li><strong>Fine wool:</strong> Usually under 22 microns, ideal for soft clothing.</li>
+          <li><strong>Medium wool:</strong> Around 24-32 microns, versatile and durable.</li>
+          <li><strong>Longwool/strong:</strong> Higher micron ranges, great for rugs and hard-wearing textiles.</li>
+        </ul>
+      </article>
+      <article class="callout" id="callout">
+        <h3>Farm Tip</h3>
+        <p id="tip-text">Click "Highlight Finest Wool" to spotlight the softest breed in the list.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>James Final</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
